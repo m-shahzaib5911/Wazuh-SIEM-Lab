@@ -1,4 +1,3 @@
-# Course Introduction
 
 ## What is Wazuh?
 
