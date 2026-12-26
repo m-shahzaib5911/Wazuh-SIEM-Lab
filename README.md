@@ -1,6 +1,6 @@
 # Wazuh SIEM Complete Lab Project
 
-A hands-on, production-oriented Wazuh SIEM laboratory built by completing a full structured course. This project covers installation, clustering, detection engineering, threat hunting, automation, dashboards, cloud monitoring, and AI-assisted analysis.
+A hands-on, production-oriented Wazuh SIEM laboratory built by completing a full, structured course. This project covers installation, clustering, detection engineering, threat hunting, automation, dashboards, cloud monitoring, and AI-assisted analysis.
 
 Fully documented with configurations, screenshots, custom rules, and operational notes, designed for learning and portfolio use.
 
@@ -57,8 +57,7 @@ wazuh-siem-lab/
 ├── configs/               # Custom configurations, rules, and decoders
 ├── scripts/               # Automation and active response scripts
 ├── screenshots/           # Screenshots organized by module
-├── architecture/          # Architecture diagrams
-└── medium/                # Medium article drafts and links
+|__ architecture/          # Architecture diagrams
 ```
 
 ---
@@ -121,10 +120,11 @@ wazuh-siem-lab/
 
 This project is also published as a practical series on Medium.
 
-- **Part 1:** Setting up Wazuh from Scratch *(Coming Soon)*
-- **Part 2:** Building the Cluster
-- **Part 3:** Detection Engineering & Threat Hunting
-- **Part 4:** Automation, Dashboards & AI
+- **Part 1:** Introduction to Wazuh *(https://medium.com/@MS-Cyberknight/how-to-prepare-the-perfect-environment-for-a-wazuh-siem-lab-9e549ae51c9f)*
+- **Part 2:** Setting up Wazuh from Scratch *(https://medium.com/@MS-Cyberknight/how-to-prepare-the-perfect-environment-for-a-wazuh-siem-lab-9e549ae51c9f)*
+- **Part 3:** Building the Cluster *(Comming soon)*
+- **Part 4:** Detection Engineering & Threat Hunting
+- **Part 5:** Automation, Dashboards & AI
 
 *Links will be updated as articles are published.*
 
